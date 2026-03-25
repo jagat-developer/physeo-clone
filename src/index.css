@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 26% 17%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 17%;
+
+    --primary: 213 61% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 43% 97%;
+    --secondary-foreground: 220 26% 17%;
+
+    --muted: 220 30% 94%;
+    --muted-foreground: 220 9% 34%;
+
+    --accent: 213 61% 46%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 90%;
+    --input: 220 15% 90%;
+    --ring: 213 61% 46%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 26% 17%;
+    --sidebar-primary: 213 61% 46%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 43% 97%;
+    --sidebar-accent-foreground: 220 26% 17%;
+    --sidebar-border: 220 15% 90%;
+    --sidebar-ring: 213 61% 46%;
+
+    --apex-dark: 220 26% 17%;
+    --apex-darker: 220 30% 12%;
+    --apex-blue: 213 61% 46%;
+    --apex-blue-light: 216 60% 58%;
+    --apex-navy: 220 26% 17%;
+
+    --section-alt: 220 43% 97%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary/70;
+  }
+
+  .section-alt {
+    background-color: hsl(var(--section-alt));
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes therapy-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-therapy-scroll {
+  animation: therapy-scroll 40s linear infinite;
+}
